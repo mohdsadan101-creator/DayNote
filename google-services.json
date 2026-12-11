@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "932063028034",
+    "firebase_url": "https://daynote-967e8-default-rtdb.firebaseio.com",
+    "project_id": "daynote-967e8",
+    "storage_bucket": "daynote-967e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932063028034:android:23f0c23996cdec5c121edb",
+        "android_client_info": {
+          "package_name": "com.daynote.diary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI6OBsAjspkmIEGKsr2lJ26R0cSGVzip4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
